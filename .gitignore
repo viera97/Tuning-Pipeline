@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local environment files (can contain tokens/secrets)
+.env
+.env.*
+!.env.example
+
+# Model/training artifacts (large generated files)
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+
+# Training output folders
+finetuned-model/
+fusioned-model/
+modelo-negocio-finetuned/
+modelo-fusionado/
+
+# Intermediate checkpoints
+checkpoint-*/
+
+# Hugging Face/local model caches
+models_cache/
+modelos_cache/
+
+# Vendor/source dependency cloned on demand
+llama.cpp/

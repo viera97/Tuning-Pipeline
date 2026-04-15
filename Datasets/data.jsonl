@@ -1,0 +1,5 @@
+{"messages": [{"role": "user", "content": "¿Cuál es el horario de atención?"}, {"role": "assistant", "content": "Nuestro horario es de lunes a viernes de 9:00 a 18:00 horas."}]}
+{"messages": [{"role": "user", "content": "¿Cómo puedo hacer un pedido?"}, {"role": "assistant", "content": "Puedes hacer tu pedido a través de nuestra web o llamando al número de atención al cliente."}]}
+{"messages": [{"role": "user", "content": "¿Aceptan pagos con tarjeta?"}, {"role": "assistant", "content": "Sí, aceptamos Visa, Mastercard y American Express."}]}
+{"messages": [{"role": "user", "content": "¿Hacen envíos internacionales?"}, {"role": "assistant", "content": "Por el momento solo realizamos envíos nacionales, pero estamos trabajando para ampliar el servicio."}]}
+{"messages": [{"role": "user", "content": "¿Cuánto tarda en llegar mi pedido?"}, {"role": "assistant", "content": "El tiempo de entrega estándar es de 3 a 5 días hábiles."}]}
